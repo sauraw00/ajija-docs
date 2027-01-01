@@ -1,0 +1,2 @@
+{"name":"server","type":"module","scripts":{"start":"node src/server.js","dev":"node --watch src/server.js","test":"node --test"},
+"dependencies":{"dotenv":"^16","express":"^5","jsonwebtoken":"^9","marked":"^14","mongoose":"^8","multer":"^2","sanitize-html":"^2"}}

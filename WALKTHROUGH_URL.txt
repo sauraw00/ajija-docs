@@ -1,0 +1,8 @@
+WALKTHROUGH_URL: [PASTE YOUR UNLISTED LOOM OR YOUTUBE LINK HERE]
+
+3-5 Minute Recording Checklist:
+1. Main user flow: Sign in (saurabh@demo.com) -> create/rename doc -> rich text formatting -> autosave -> refresh persistence.
+2. File upload: Import a .md or .txt file (<= 1 MB) and show unsupported file rejection.
+3. Sharing flow: Share doc with priya@demo.com -> switch account -> show owned vs shared distinction & edit access.
+4. Scope decisions: Explain what was intentionally deprioritized (real-time CRDT, comments, version history, .docx, unsharing).
+5. Engineering & AI workflow: Briefly walk through HTML sanitization contract, sequential autosave queue, automated tests, and how AI assisted (and what was changed/rejected).

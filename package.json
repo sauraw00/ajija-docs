@@ -1,0 +1,1 @@
+{"name":"ajaia-docs","private":true,"scripts":{"build":"npm i --prefix server && npm i --include=dev --prefix client && npm run build --prefix client","start":"npm start --prefix server","test":"npm test --prefix server"},"dependencies":{"git":"^0.1.5"}}
